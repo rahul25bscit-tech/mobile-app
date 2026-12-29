@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [9487012] - 2026-12-29 14:57:31 IST
+
+- **Progression**: `d08a295` --> `900b734` --> `9487012`
+- **Old Commit Hash**: `d08a295`
+- **New Commit Hash**: `9487012`
+- **Timestamp (IST)**: `2026-12-29 14:57:31 IST`
+- **Commit Message**: `feat: scaffold Civpath app structure`
+
+### Progression Summary
+Replaced the Flutter counter starter with the Civpath app shell and four-item navigation.
+Added theme tokens, domain models, repository contracts, storage adapter, controllers, screens, and shared widgets.
+Verified the skeleton with `flutter analyze`; the analyzer reported no issues.
+
+### Keylogger Report
+The newest keylogger log file is present but its keystroke contents were not inspected.
+The primary commit contains only Source-Code/lib files; keylogger files were not staged.
+The keylogger executable and log files remain untracked in the working tree.
+
+---
+
 ## [d08a295] - 2026-12-29 14:35:08 IST
 
 - **Progression**: `2927ef4` --> `140d217` --> `d08a295`
