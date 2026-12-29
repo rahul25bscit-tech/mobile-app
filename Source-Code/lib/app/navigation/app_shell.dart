@@ -7,8 +7,13 @@ import '../../features/reference/reference_screen.dart';
 import 'app_routes.dart';
 
 class AppShell extends StatefulWidget {
-  const AppShell({super.key, required this.onThemeModeChanged});
+  const AppShell({
+    super.key,
+    required this.themeMode,
+    required this.onThemeModeChanged,
+  });
 
+  final ThemeMode themeMode;
   final ValueChanged<ThemeMode> onThemeModeChanged;
 
   @override
@@ -62,7 +67,10 @@ class _AppShellState extends State<AppShell> {
               tooltip: 'Settings',
               onPressed: () => Navigator.of(context).pushNamed(
                 AppRoutes.settings,
-                arguments: widget.onThemeModeChanged,
+                arguments: SettingsRouteArgs(
+                  themeMode: widget.themeMode,
+                  onThemeModeChanged: widget.onThemeModeChanged,
+                ),
               ),
               child: const Icon(Icons.settings_outlined),
             )

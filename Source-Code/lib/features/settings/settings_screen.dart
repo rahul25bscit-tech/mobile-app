@@ -3,8 +3,13 @@ import 'package:material_ui/material_ui.dart';
 import '../../core/widgets/section_card.dart';
 
 class SettingsScreen extends StatefulWidget {
-  const SettingsScreen({super.key, this.onThemeModeChanged});
+  const SettingsScreen({
+    super.key,
+    this.initialThemeMode = ThemeMode.system,
+    this.onThemeModeChanged,
+  });
 
+  final ThemeMode initialThemeMode;
   final ValueChanged<ThemeMode>? onThemeModeChanged;
 
   @override
@@ -12,7 +17,7 @@ class SettingsScreen extends StatefulWidget {
 }
 
 class _SettingsScreenState extends State<SettingsScreen> {
-  ThemeMode _themeMode = ThemeMode.system;
+  late ThemeMode _themeMode = widget.initialThemeMode;
 
   @override
   Widget build(BuildContext context) {
