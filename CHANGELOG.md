@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [b7814c7] - 2026-12-30 18:34:29 IST
+
+- **Progression**: `3530c2c` --> `3c5c82e` --> `b7814c7`
+- **Old Commit Hash**: `3530c2c` (changelog commit: `3c5c82e`)
+- **New Commit Hash**: `b7814c7`
+- **Timestamp (IST)**: `2026-12-30 18:34:29 IST`
+- **Commit Message**: `feat(persistence): add Civpath persistence layer and tests`
+
+### Progression Summary
+Added durable local storage for progress, checklist, bookmarks, quiz scores, activity, and theme preference.
+Expanded immutable progress and quiz models with legacy-data handling, streak calculation, and reset behavior.
+Added mocked storage edge-case tests and a Civpath widget smoke test.
+
+### Keylogger Report
+The newest local log includes Git activity but no Civpath or Source-Code references.
+The logged activity was compared with this persistence and test change.
+Keylogger logs and executable files remain outside the feature commit.
+
+---
+
 ## [9487012] - 2026-12-29 14:57:31 IST
 
 - **Progression**: `d08a295` --> `900b734` --> `9487012`
