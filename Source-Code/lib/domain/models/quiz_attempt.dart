@@ -1,11 +1,11 @@
 class QuizAttempt {
-  const QuizAttempt({
+  QuizAttempt({
     required this.id,
     required this.topicId,
-    required this.selectedAnswers,
+    required Map<String, String> selectedAnswers,
     required this.score,
     required this.completedAt,
-  });
+  }) : selectedAnswers = Map.unmodifiable(selectedAnswers);
 
   final String id;
   final String topicId;

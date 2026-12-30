@@ -7,7 +7,7 @@ class ProgressController extends ChangeNotifier {
   ProgressController(this._progressRepository);
 
   final ProgressRepository _progressRepository;
-  UserProgress progress = const UserProgress();
+  UserProgress progress = UserProgress();
 
   Future<void> load() async {
     progress = await _progressRepository.loadProgress();

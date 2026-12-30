@@ -8,7 +8,9 @@ import 'navigation/app_routes.dart';
 import 'navigation/app_shell.dart';
 
 class CivpathApp extends StatefulWidget {
-  const CivpathApp({super.key});
+  const CivpathApp({super.key, this.providers});
+
+  final AppProviders? providers;
 
   @override
   State<CivpathApp> createState() => _CivpathAppState();
@@ -21,7 +23,7 @@ class _CivpathAppState extends State<CivpathApp> {
   @override
   void initState() {
     super.initState();
-    final providers = AppProviders();
+    final providers = widget.providers ?? AppProviders();
     _settingsController = SettingsController(providers.progressRepository)
       ..addListener(_syncThemeMode);
     _settingsController.load();

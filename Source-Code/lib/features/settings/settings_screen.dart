@@ -29,6 +29,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
           SectionCard(
             title: 'Appearance',
             child: DropdownButtonFormField<ThemeMode>(
+              key: const ValueKey('theme-mode-picker'),
               initialValue: _themeMode,
               decoration: const InputDecoration(labelText: 'Theme'),
               items: const [
