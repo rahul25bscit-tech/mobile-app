@@ -19,26 +19,47 @@ abstract final class AppRoutes {
   static const knowledgeCheck = '/knowledge-check';
   static const settings = '/settings';
 
+  static PageRouteBuilder<void> _route(
+    WidgetBuilder builder,
+    RouteSettings settings,
+  ) => PageRouteBuilder<void>(
+    settings: settings,
+    transitionDuration: const Duration(milliseconds: 240),
+    reverseTransitionDuration: const Duration(milliseconds: 180),
+    pageBuilder: (context, animation, secondaryAnimation) => builder(context),
+    transitionsBuilder: (context, animation, secondaryAnimation, child) {
+      final curved = CurvedAnimation(
+        parent: animation,
+        curve: Curves.easeOutCubic,
+        reverseCurve: Curves.easeInCubic,
+      );
+      return FadeTransition(
+        opacity: curved,
+        child: SlideTransition(
+          position: Tween<Offset>(
+            begin: const Offset(0.035, 0),
+            end: Offset.zero,
+          ).animate(curved),
+          child: child,
+        ),
+      );
+    },
+  );
+
   static Route<dynamic>? onGenerateRoute(RouteSettings settings) {
     switch (settings.name) {
       case topicDetail:
-        return MaterialPageRoute<void>(
-          builder: (_) => const TopicDetailScreen(),
-          settings: settings,
-        );
+        return _route((_) => const TopicDetailScreen(), settings);
       case knowledgeCheck:
-        return MaterialPageRoute<void>(
-          builder: (_) => const KnowledgeCheckScreen(),
-          settings: settings,
-        );
+        return _route((_) => const KnowledgeCheckScreen(), settings);
       case AppRoutes.settings:
         final args = settings.arguments as SettingsRouteArgs?;
-        return MaterialPageRoute<void>(
-          builder: (_) => SettingsScreen(
+        return _route(
+          (_) => SettingsScreen(
             initialThemeMode: args?.themeMode ?? ThemeMode.system,
             onThemeModeChanged: args?.onThemeModeChanged,
           ),
-          settings: settings,
+          settings,
         );
     }
     return null;

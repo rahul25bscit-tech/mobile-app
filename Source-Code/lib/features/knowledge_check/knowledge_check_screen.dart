@@ -7,12 +7,10 @@ class KnowledgeCheckScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('Knowledge check')),
-      body: const EmptyState(
-        title: 'Quiz questions are coming soon',
-        message: 'You can review the learning topics while this section is being prepared.',
-      ),
+    return const EmptyState(
+      key: ValueKey('quiz-content'),
+      title: 'Quiz questions are coming soon',
+      message: 'You can review the learning topics while this section is being prepared.',
     );
   }
 }
