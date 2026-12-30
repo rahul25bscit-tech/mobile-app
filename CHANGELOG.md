@@ -24,6 +24,26 @@ The keylogger executable and log files remain untracked in the working tree.
 
 ---
 
+## [3530c2c] - 2026-12-30 18:11:56 IST
+
+- **Progression**: `f3dea83` --> `15217f0` --> `3530c2c`
+- **Old Commit Hash**: `f3dea83`
+- **New Commit Hash**: `3530c2c`
+- **Timestamp (IST)**: `2026-12-30 18:11:56 IST`
+- **Commit Message**: `feat(content): add citizen service catalog and models`
+
+### Progression Summary
+Added immutable JSON models for learning paths, modules, requirements, examples, next steps, quizzes, and reference cards.
+Seeded a versioned offline catalog with four jurisdiction-neutral learning tracks, eight modules, quizzes, and references.
+Added model serialization, collection immutability, and bundled-catalog tests; `flutter analyze` reports no issues.
+
+### Keylogger Report
+Keylogger runtime files are present locally; log contents were not inspected.
+The primary commit contains only Civpath content, models, repository/controller wiring, and tests.
+No keylogger executable or log files were included in this commit.
+
+---
+
 ## [f3dea83] - 2026-12-29 15:46:45 IST
 
 - **Progression**: `9487012` --> `5bf6a06` --> `f3dea83`
