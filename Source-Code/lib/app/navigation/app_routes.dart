@@ -14,6 +14,18 @@ class SettingsRouteArgs {
   final ValueChanged<ThemeMode> onThemeModeChanged;
 }
 
+class TopicRouteArgs {
+  const TopicRouteArgs({
+    required this.topicId,
+    required this.title,
+    required this.summary,
+  });
+
+  final String topicId;
+  final String title;
+  final String summary;
+}
+
 abstract final class AppRoutes {
   static const topicDetail = '/topic';
   static const knowledgeCheck = '/knowledge-check';
@@ -49,7 +61,14 @@ abstract final class AppRoutes {
   static Route<dynamic>? onGenerateRoute(RouteSettings settings) {
     switch (settings.name) {
       case topicDetail:
-        return _route((_) => const TopicDetailScreen(), settings);
+        final args = settings.arguments as TopicRouteArgs?;
+        return _route(
+          (_) => TopicDetailScreen(
+            title: args?.title ?? 'Getting started',
+            summary: args?.summary ?? 'Start by identifying the service you need and checking its current instructions.',
+          ),
+          settings,
+        );
       case knowledgeCheck:
         return _route((_) => const KnowledgeCheckScreen(), settings);
       case AppRoutes.settings:

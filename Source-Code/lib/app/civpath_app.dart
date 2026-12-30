@@ -18,13 +18,14 @@ class CivpathApp extends StatefulWidget {
 
 class _CivpathAppState extends State<CivpathApp> {
   ThemeMode _themeMode = ThemeMode.system;
+  late final AppProviders _providers;
   late final SettingsController _settingsController;
 
   @override
   void initState() {
     super.initState();
-    final providers = widget.providers ?? AppProviders();
-    _settingsController = SettingsController(providers.progressRepository)
+    _providers = widget.providers ?? AppProviders();
+    _settingsController = SettingsController(_providers.progressRepository)
       ..addListener(_syncThemeMode);
     _settingsController.load();
   }
@@ -66,7 +67,11 @@ class _CivpathAppState extends State<CivpathApp> {
       darkTheme: AppTheme.dark,
       themeMode: _themeMode,
       onGenerateRoute: AppRoutes.onGenerateRoute,
-      home: AppShell(themeMode: _themeMode, onThemeModeChanged: _setThemeMode),
+      home: AppShell(
+        providers: _providers,
+        themeMode: _themeMode,
+        onThemeModeChanged: _setThemeMode,
+      ),
     );
   }
 }

@@ -10,10 +10,11 @@ class AppProviders {
   AppProviders({
     LocalStorageService? storage,
     BundledContentSource? contentSource,
+    GuideRepository? guideRepository,
   }) : storage = storage ?? SharedPreferencesLocalStorageService() {
-    guideRepository = BundledGuideRepository(
-      contentSource ?? BundledContentSource(),
-    );
+    this.guideRepository =
+        guideRepository ??
+        BundledGuideRepository(contentSource ?? BundledContentSource());
     progressRepository = LocalProgressRepository(this.storage);
   }
 

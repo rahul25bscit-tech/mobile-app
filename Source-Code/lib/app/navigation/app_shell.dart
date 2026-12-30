@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 
+import '../app_providers.dart';
 import '../../features/home/home_screen.dart';
 import '../../features/knowledge_check/knowledge_check_screen.dart';
 import '../../features/learning_path/learning_path_screen.dart';
@@ -9,10 +10,12 @@ import 'app_routes.dart';
 class AppShell extends StatefulWidget {
   const AppShell({
     super.key,
+    required this.providers,
     required this.themeMode,
     required this.onThemeModeChanged,
   });
 
+  final AppProviders providers;
   final ThemeMode themeMode;
   final ValueChanged<ThemeMode> onThemeModeChanged;
 
@@ -69,7 +72,11 @@ class _AppShellState extends State<AppShell> {
   @override
   Widget build(BuildContext context) {
     final pages = <Widget>[
-      const HomeScreen(key: ValueKey('learn-tab')),
+      HomeScreen(
+        key: const ValueKey('learn-tab'),
+        guideRepository: widget.providers.guideRepository,
+        progressRepository: widget.providers.progressRepository,
+      ),
       const LearningPathScreen(key: ValueKey('paths-tab')),
       const KnowledgeCheckScreen(key: ValueKey('quiz-tab')),
       const ReferenceScreen(key: ValueKey('reference-tab')),
