@@ -4,6 +4,26 @@ All notable commit-by-commit progressions for this project are documented in thi
 
 ---
 
+## [177cd8c] - 2026-12-30 20:15:44 IST
+
+- **Progression**: `625761c` --> `479c926` --> `177cd8c`
+- **Old Commit Hash**: `625761c` (changelog commit: `479c926`)
+- **New Commit Hash**: `177cd8c`
+- **Timestamp (IST)**: `2026-12-30 20:15:44 IST`
+- **Commit Message**: `feat(dashboard): add dashboard views and routing`
+
+### Progression Summary
+Built a Learn dashboard with welcome, overall completion, resume, recommendation, and popular topic sections.
+Connected dashboard state to the bundled offline guide and locally persisted topic and activity progress.
+Added first-run, saved-progress, empty-content, and topic-resume widget coverage.
+
+### Keylogger Report
+The newest local log includes Git activity but no Civpath or Source-Code references.
+The logged activity was compared with this dashboard and routing change.
+Keylogger logs and executable files remain outside the feature commit.
+
+---
+
 ## [625761c] - 2026-12-30 19:47:37 IST
 
 - **Progression**: `b7814c7` --> `4483849` --> `625761c`
