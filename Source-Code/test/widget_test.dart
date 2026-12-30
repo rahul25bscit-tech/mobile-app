@@ -54,7 +54,7 @@ void main() {
     await tester.tap(find.text('Paths'));
     await tester.pumpAndSettle();
     expect(find.text('Learning paths'), findsOneWidget);
-    expect(find.byKey(const ValueKey('paths-content')), findsOneWidget);
+    expect(find.byKey(const ValueKey('learning-path-grid')), findsOneWidget);
 
     await tester.tap(find.text('Quiz'));
     await tester.pumpAndSettle();
@@ -100,6 +100,99 @@ void main() {
     await tester.tap(find.text('Paths'));
     await tester.pumpAndSettle();
     expect(find.text('Learning paths'), findsOneWidget);
+    final grid = tester.widget<GridView>(
+      find.byKey(const ValueKey('learning-path-grid')),
+    );
+    expect(
+      (grid.gridDelegate as SliverGridDelegateWithFixedCrossAxisCount)
+          .crossAxisCount,
+      2,
+    );
+  });
+
+  testWidgets('path filters and track progress reflect local data', (
+    tester,
+  ) async {
+    tester.view.physicalSize = const Size(412, 892);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.resetPhysicalSize);
+    addTearDown(tester.view.resetDevicePixelRatio);
+
+    final storage = MemoryLocalStorageService();
+    final progressRepository = LocalProgressRepository(storage);
+    await progressRepository.setTopicCompleted(
+      'records-understanding-a-record',
+      completed: true,
+      at: DateTime(2026, 12, 30),
+    );
+    await tester.pumpWidget(
+      CivpathApp(
+        providers: AppProviders(
+          storage: storage,
+          guideRepository: _DashboardGuideRepository(),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Paths'));
+    await tester.pumpAndSettle();
+
+    final grid = tester.widget<GridView>(
+      find.byKey(const ValueKey('learning-path-grid')),
+    );
+    expect(
+      (grid.gridDelegate as SliverGridDelegateWithFixedCrossAxisCount)
+          .crossAxisCount,
+      1,
+    );
+    expect(find.text('Identity & Civil Records'), findsOneWidget);
+    expect(find.text('1 of 2 complete'), findsOneWidget);
+    expect(find.text('50%'), findsOneWidget);
+    expect(find.text('Beginner'), findsWidgets);
+    expect(find.text('10 min'), findsWidgets);
+    expect(find.text('2 topics'), findsWidgets);
+
+    await _tapPathFilter(tester, 'Rights');
+    expect(find.text('Civic Rights & Duties'), findsOneWidget);
+    expect(find.text('Identity & Civil Records'), findsNothing);
+
+    await _tapPathFilter(tester, 'Services');
+    expect(find.text('Public Welfare & Benefits'), findsOneWidget);
+    expect(find.text('Civic Rights & Duties'), findsNothing);
+
+    await _tapPathFilter(tester, 'Governance');
+    expect(find.text('Local Governance & Grievances'), findsOneWidget);
+    expect(find.text('Public Welfare & Benefits'), findsNothing);
+
+    await _tapPathFilter(tester, 'Essential');
+    expect(find.text('Identity & Civil Records'), findsOneWidget);
+    expect(find.text('Local Governance & Grievances'), findsNothing);
+
+    await _tapPathFilter(tester, 'All');
+    expect(find.text('Identity & Civil Records'), findsOneWidget);
+    expect(find.text('Civic Rights & Duties'), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.text('Public Welfare & Benefits'),
+      260,
+      scrollable: find
+          .descendant(
+            of: find.byKey(const ValueKey('learning-path-grid')),
+            matching: find.byType(Scrollable),
+          )
+          .first,
+    );
+    expect(find.text('Public Welfare & Benefits'), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.text('Local Governance & Grievances'),
+      260,
+      scrollable: find
+          .descendant(
+            of: find.byKey(const ValueKey('learning-path-grid')),
+            matching: find.byType(Scrollable),
+          )
+          .first,
+    );
+    expect(find.text('Local Governance & Grievances'), findsOneWidget);
   });
 
   testWidgets('first run offers a clear starting point and saves resume data', (
@@ -318,3 +411,10 @@ TopicModule _module(String id, String pathId, String title) => TopicModule(
   nextSteps: const [],
   quizQuestions: const [],
 );
+
+Future<void> _tapPathFilter(WidgetTester tester, String label) async {
+  await tester.ensureVisible(find.text(label));
+  await tester.pumpAndSettle();
+  await tester.tap(find.text(label));
+  await tester.pumpAndSettle();
+}

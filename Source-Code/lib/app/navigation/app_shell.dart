@@ -77,7 +77,11 @@ class _AppShellState extends State<AppShell> {
         guideRepository: widget.providers.guideRepository,
         progressRepository: widget.providers.progressRepository,
       ),
-      const LearningPathScreen(key: ValueKey('paths-tab')),
+      LearningPathScreen(
+        key: const ValueKey('paths-tab'),
+        guideRepository: widget.providers.guideRepository,
+        progressRepository: widget.providers.progressRepository,
+      ),
       const KnowledgeCheckScreen(key: ValueKey('quiz-tab')),
       const ReferenceScreen(key: ValueKey('reference-tab')),
     ];
