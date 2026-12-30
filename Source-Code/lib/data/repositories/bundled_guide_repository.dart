@@ -1,26 +1,38 @@
 import '../../domain/models/learning_path.dart';
 import '../../domain/models/quiz_question.dart';
-import '../../domain/models/reference_entry.dart';
-import '../../domain/models/topic.dart';
+import '../../domain/models/reference_card.dart';
+import '../../domain/models/topic_module.dart';
 import '../../domain/repositories/guide_repository.dart';
 import '../content/bundled_content_source.dart';
 
 class BundledGuideRepository implements GuideRepository {
-  const BundledGuideRepository(this._source);
+  BundledGuideRepository(this._source);
 
   final BundledContentSource _source;
 
   @override
-  Future<LearningPath> getLearningPath() async => _source.learningPath;
+  Future<List<LearningPath>> getLearningPaths() async =>
+      (await _source.loadCatalog()).learningPaths;
 
   @override
-  Future<List<Topic>> getTopics() async => _source.topics;
+  Future<List<TopicModule>> getModules({String? pathId}) async {
+    final paths = (await _source.loadCatalog()).learningPaths;
+    return paths
+        .where((path) => pathId == null || path.id == pathId)
+        .expand((path) => path.modules)
+        .toList(growable: false);
+  }
 
   @override
-  Future<List<QuizQuestion>> getQuestions(String topicId) async =>
-      _source.questionsFor(topicId);
+  Future<List<QuizQuestion>> getQuestions(String moduleId) async {
+    final modules = await getModules();
+    return modules
+        .where((module) => module.id == moduleId)
+        .expand((module) => module.quizQuestions)
+        .toList(growable: false);
+  }
 
   @override
-  Future<List<ReferenceEntry>> getReferenceEntries() async =>
-      _source.referenceEntries;
+  Future<List<ReferenceCard>> getReferenceCards() async =>
+      (await _source.loadCatalog()).referenceCards;
 }

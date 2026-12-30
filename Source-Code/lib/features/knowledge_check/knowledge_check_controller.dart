@@ -9,8 +9,8 @@ class KnowledgeCheckController extends ChangeNotifier {
   final GuideRepository _guideRepository;
   List<QuizQuestion> questions = const [];
 
-  Future<void> load(String topicId) async {
-    questions = await _guideRepository.getQuestions(topicId);
+  Future<void> load(String moduleId) async {
+    questions = await _guideRepository.getQuestions(moduleId);
     notifyListeners();
   }
 }

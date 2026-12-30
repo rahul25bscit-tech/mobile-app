@@ -1,16 +1,16 @@
 import 'package:flutter/foundation.dart';
 
-import '../../domain/models/reference_entry.dart';
+import '../../domain/models/reference_card.dart';
 import '../../domain/repositories/guide_repository.dart';
 
 class ReferenceController extends ChangeNotifier {
   ReferenceController(this._guideRepository);
 
   final GuideRepository _guideRepository;
-  List<ReferenceEntry> entries = const [];
+  List<ReferenceCard> cards = const [];
 
   Future<void> load() async {
-    entries = await _guideRepository.getReferenceEntries();
+    cards = await _guideRepository.getReferenceCards();
     notifyListeners();
   }
 }

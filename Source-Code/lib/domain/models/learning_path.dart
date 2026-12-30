@@ -1,31 +1,34 @@
+import 'model_json.dart';
+import 'topic_module.dart';
+
 class LearningPath {
-  const LearningPath({
+  LearningPath({
     required this.id,
     required this.title,
     required this.summary,
-    required this.topicIds,
-    required this.contentVersion,
-  });
+    required this.category,
+    required List<TopicModule> modules,
+  }) : modules = List.unmodifiable(modules);
 
   final String id;
   final String title;
   final String summary;
-  final List<String> topicIds;
-  final int contentVersion;
+  final String category;
+  final List<TopicModule> modules;
 
-  factory LearningPath.fromJson(Map<String, Object?> json) => LearningPath(
-    id: json['id']! as String,
-    title: json['title']! as String,
-    summary: json['summary']! as String,
-    topicIds: (json['topicIds']! as List<Object?>).cast<String>(),
-    contentVersion: json['contentVersion']! as int,
+  factory LearningPath.fromJson(JsonObject json) => LearningPath(
+    id: jsonString(json, 'id'),
+    title: jsonString(json, 'title'),
+    summary: jsonString(json, 'summary'),
+    category: jsonString(json, 'category'),
+    modules: jsonObjects(json, 'modules', TopicModule.fromJson),
   );
 
-  Map<String, Object?> toJson() => {
+  JsonObject toJson() => {
     'id': id,
     'title': title,
     'summary': summary,
-    'topicIds': topicIds,
-    'contentVersion': contentVersion,
+    'category': category,
+    'modules': modules.map((module) => module.toJson()).toList(),
   };
 }

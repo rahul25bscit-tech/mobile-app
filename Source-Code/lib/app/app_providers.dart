@@ -9,9 +9,11 @@ import '../domain/repositories/progress_repository.dart';
 class AppProviders {
   AppProviders({
     LocalStorageService? storage,
-    BundledContentSource contentSource = const BundledContentSource(),
+    BundledContentSource? contentSource,
   }) : storage = storage ?? SharedPreferencesLocalStorageService() {
-    guideRepository = BundledGuideRepository(contentSource);
+    guideRepository = BundledGuideRepository(
+      contentSource ?? BundledContentSource(),
+    );
     progressRepository = LocalProgressRepository(this.storage);
   }
 

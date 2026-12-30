@@ -7,10 +7,10 @@ class HomeController extends ChangeNotifier {
   HomeController(this._guideRepository);
 
   final GuideRepository _guideRepository;
-  LearningPath? learningPath;
+  List<LearningPath> learningPaths = const [];
 
   Future<void> load() async {
-    learningPath = await _guideRepository.getLearningPath();
+    learningPaths = await _guideRepository.getLearningPaths();
     notifyListeners();
   }
 }

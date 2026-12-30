@@ -1,37 +1,45 @@
+import 'model_json.dart';
+
 class QuizQuestion {
-  const QuizQuestion({
+  QuizQuestion({
     required this.id,
-    required this.topicId,
+    required this.moduleId,
     required this.prompt,
-    required this.choices,
-    required this.correctChoiceId,
+    required List<String> options,
+    required this.correctOptionIndex,
     required this.explanation,
-  });
+  }) : options = List.unmodifiable(options) {
+    if (this.options.length < 2 ||
+        correctOptionIndex < 0 ||
+        correctOptionIndex >= this.options.length) {
+      throw ArgumentError(
+        'A quiz needs at least two options and a valid answer index.',
+      );
+    }
+  }
 
   final String id;
-  final String topicId;
+  final String moduleId;
   final String prompt;
-  final Map<String, String> choices;
-  final String correctChoiceId;
+  final List<String> options;
+  final int correctOptionIndex;
   final String explanation;
 
-  factory QuizQuestion.fromJson(Map<String, Object?> json) => QuizQuestion(
-    id: json['id']! as String,
-    topicId: json['topicId']! as String,
-    prompt: json['prompt']! as String,
-    choices: (json['choices']! as Map<Object?, Object?>).map(
-      (key, value) => MapEntry(key as String, value as String),
-    ),
-    correctChoiceId: json['correctChoiceId']! as String,
-    explanation: json['explanation']! as String,
+  factory QuizQuestion.fromJson(JsonObject json) => QuizQuestion(
+    id: jsonString(json, 'id'),
+    moduleId: jsonString(json, 'moduleId'),
+    prompt: jsonString(json, 'prompt'),
+    options: jsonStrings(json, 'options'),
+    correctOptionIndex: jsonInt(json, 'correctOptionIndex'),
+    explanation: jsonString(json, 'explanation'),
   );
 
-  Map<String, Object?> toJson() => {
+  JsonObject toJson() => {
     'id': id,
-    'topicId': topicId,
+    'moduleId': moduleId,
     'prompt': prompt,
-    'choices': choices,
-    'correctChoiceId': correctChoiceId,
+    'options': options,
+    'correctOptionIndex': correctOptionIndex,
     'explanation': explanation,
   };
 }

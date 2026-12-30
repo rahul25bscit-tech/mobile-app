@@ -1,0 +1,688 @@
+{
+  "contentVersion": 1,
+  "scopeNotice": "Jurisdiction-neutral learning sample. It explains how to prepare and find authoritative information; it does not set eligibility, required documents, fees, deadlines, legal rights, or outcomes. Confirm current rules with the responsible official service in your area.",
+  "learningPaths": [
+    {
+      "id": "identity-civil-records",
+      "title": "Identity & Civil Records",
+      "category": "Identity and records",
+      "summary": "Understand how identity information and civil event records support public services, and how to prepare for a record request or correction.",
+      "modules": [
+        {
+          "id": "records-understanding-a-record",
+          "pathId": "identity-civil-records",
+          "title": "Understand the record you need",
+          "summary": "Distinguish identity evidence from civil records and identify the office that maintains the record.",
+          "estimatedMinutes": 8,
+          "learningObjectives": [
+            "Describe the purpose of identity information and civil event records.",
+            "Identify the issuing or maintaining authority before beginning a request.",
+            "Recognize that accepted evidence and correction procedures vary by location."
+          ],
+          "sections": [
+            "Identity information can help a service match a person to a record. Civil records document events such as a birth, marriage, or death when local law provides for those records. The record type and responsible office depend on the jurisdiction.",
+            "Start with the service outcome you need: proving identity, obtaining a record copy, registering an event, or asking to correct an existing entry. These are different tasks and may use different processes.",
+            "Use the official office or service page to confirm its role, current instructions, accepted evidence, fees, delivery options, and support channels. A general guide cannot determine which record or evidence will be accepted in an individual case."
+          ],
+          "requirements": [
+            {
+              "id": "records-purpose",
+              "title": "Name the service outcome",
+              "guidance": "Write down whether you need identity verification, registration, a copy, or a correction before contacting an office.",
+              "whyItMatters": "A clear outcome helps route the question to the correct service and avoids treating different procedures as interchangeable.",
+              "kind": "planning"
+            },
+            {
+              "id": "records-authority",
+              "title": "Confirm the record authority",
+              "guidance": "Check the current official source for the office responsible for the record and the area it serves.",
+              "whyItMatters": "Record responsibilities may be divided by event type, location, or level of government.",
+              "kind": "verification"
+            }
+          ],
+          "examples": [
+            {
+              "id": "records-copy-example",
+              "title": "Requesting a record copy",
+              "scenario": "A resident needs a civil record for another service and is unsure which office holds it.",
+              "considerations": [
+                "Identify where and when the event was recorded, if known.",
+                "Use the responsible authority's current lookup or contact instructions.",
+                "Ask what proof of identity or relationship is accepted before sending personal information."
+              ],
+              "takeaway": "Confirm the record holder and its own request process before preparing an application."
+            }
+          ],
+          "nextSteps": [
+            {
+              "id": "records-next-find-authority",
+              "title": "Find the official record authority",
+              "description": "Use a government directory or official service page to identify the office for the record and location.",
+              "order": 1
+            },
+            {
+              "id": "records-next-note-questions",
+              "title": "Write down what to confirm",
+              "description": "Make a short checklist of accepted evidence, submission options, charges, and how to get help.",
+              "order": 2
+            }
+          ],
+          "quizQuestions": [
+            {
+              "id": "records-understanding-check",
+              "moduleId": "records-understanding-a-record",
+              "prompt": "What is the safest first step when you are unsure which office holds a civil record?",
+              "options": [
+                "Send identity documents to the first office you find.",
+                "Confirm the responsible authority using a current official source.",
+                "Assume every office uses the same record system."
+              ],
+              "correctOptionIndex": 1,
+              "explanation": "Record responsibilities and procedures vary. Confirming the responsible authority helps prevent misdirected requests and unnecessary disclosure of personal information."
+            }
+          ]
+        },
+        {
+          "id": "records-request-or-correction",
+          "pathId": "identity-civil-records",
+          "title": "Prepare a request or correction",
+          "summary": "Organize the information you have, ask what evidence is accepted, and keep a record of the request.",
+          "estimatedMinutes": 9,
+          "learningObjectives": [
+            "Compare the existing record with the change or copy being requested.",
+            "Prepare only the information and evidence requested by the official service.",
+            "Keep a safe reference for follow-up without exposing sensitive details."
+          ],
+          "sections": [
+            "For a correction, first identify the exact entry that appears wrong and the change being requested. The authority may distinguish clerical fixes from changes that require additional review or evidence.",
+            "Follow the current checklist from the responsible office. Do not assume a particular document, witness, translation, appointment, or fee is universal. Ask the office about accessible formats or help if the instructions are difficult to use.",
+            "After submitting, keep the receipt or reference number and note the submission date and official contact route. Store copies securely, and share personal records only through channels confirmed by the authority."
+          ],
+          "requirements": [
+            {
+              "id": "records-correction-details",
+              "title": "Describe the requested change precisely",
+              "guidance": "Record the current entry, the requested correction, and any explanation the official form asks for.",
+              "whyItMatters": "A precise request helps the reviewing office understand what is being asked without implying an outcome.",
+              "kind": "information"
+            },
+            {
+              "id": "records-secure-evidence",
+              "title": "Use the official evidence checklist",
+              "guidance": "Confirm which evidence is relevant and how it should be submitted before sharing copies.",
+              "whyItMatters": "Evidence rules and secure submission methods differ, and unnecessary disclosure can put personal information at risk.",
+              "kind": "evidence"
+            }
+          ],
+          "examples": [
+            {
+              "id": "records-correction-example",
+              "title": "A spelling correction request",
+              "scenario": "A person notices a spelling difference between a record and another document and wants to know whether a correction is possible.",
+              "considerations": [
+                "Compare the original record and the official correction instructions.",
+                "Ask which evidence the record authority accepts for this type of change.",
+                "Keep the request receipt and wait for the authority's decision or follow-up request."
+              ],
+              "takeaway": "A mismatch is a reason to ask about the correction process, not a guarantee that a specific change will be approved."
+            }
+          ],
+          "nextSteps": [
+            {
+              "id": "records-next-check-form",
+              "title": "Review the current official form",
+              "description": "Check the form version, instructions, and submission channel on the responsible authority's site or office.",
+              "order": 1
+            },
+            {
+              "id": "records-next-save-reference",
+              "title": "Save the submission reference safely",
+              "description": "Keep the receipt or reference in a private place and use it when following up through official channels.",
+              "order": 2
+            }
+          ],
+          "quizQuestions": [
+            {
+              "id": "records-correction-check",
+              "moduleId": "records-request-or-correction",
+              "prompt": "Why should you confirm the evidence checklist with the record authority?",
+              "options": [
+                "Evidence and submission rules can vary by authority and request type.",
+                "Every correction request has identical evidence requirements.",
+                "A receipt means the requested correction is automatically approved."
+              ],
+              "correctOptionIndex": 0,
+              "explanation": "The authority decides the applicable procedure. A receipt confirms submission or receipt of material, not a guaranteed decision."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "civic-rights-duties",
+      "title": "Civic Rights & Duties",
+      "category": "Civic participation",
+      "summary": "Learn how to seek fair access to public services and participate responsibly in community and public processes.",
+      "modules": [
+        {
+          "id": "rights-accessing-services",
+          "pathId": "civic-rights-duties",
+          "title": "Access public services fairly",
+          "summary": "Prepare a clear service request, ask for accessible support, and learn how to raise a concern about treatment.",
+          "estimatedMinutes": 8,
+          "learningObjectives": [
+            "Explain a service need clearly and respectfully.",
+            "Ask the office about accessibility, language, or communication support.",
+            "Find the official route for review or complaint when a concern is unresolved."
+          ],
+          "sections": [
+            "People should be able to find out what a public service offers and how to contact it. The exact rights, eligibility rules, and review procedures are set by local law and the responsible authority.",
+            "When contacting a service, state the outcome you need, relevant dates or reference numbers, and the question you want answered. Ask how to receive information in an accessible format or through a suitable communication channel.",
+            "If you believe a service concern has not been handled, check the office's published review or grievance process. Keep the account factual and use the appropriate official channel; this guide cannot decide whether a legal right was breached."
+          ],
+          "requirements": [
+            {
+              "id": "access-clear-request",
+              "title": "State the service need",
+              "guidance": "Describe the service, the result you are seeking, and any reference or contact history that is relevant.",
+              "whyItMatters": "A focused request makes it easier for staff to identify the question and explain the applicable process.",
+              "kind": "communication"
+            },
+            {
+              "id": "access-support-needs",
+              "title": "Ask about communication support",
+              "guidance": "Tell the responsible office what format, language, or channel would help you understand and use its service.",
+              "whyItMatters": "Available accommodations and support options vary, so asking the service directly gives current information.",
+              "kind": "accessibility"
+            }
+          ],
+          "examples": [
+            {
+              "id": "access-format-example",
+              "title": "Requesting another format",
+              "scenario": "A resident cannot use a service's standard online instructions and needs a different way to understand the steps.",
+              "considerations": [
+                "Contact the service through an official channel and explain the access barrier.",
+                "Ask which alternative formats or assistance options are available.",
+                "Note the response and any next contact route the office provides."
+              ],
+              "takeaway": "Ask the service about its available support rather than assuming one format works for everyone."
+            }
+          ],
+          "nextSteps": [
+            {
+              "id": "access-next-find-contact",
+              "title": "Find the service's official contact route",
+              "description": "Use an official directory, office, or service page to avoid sending personal details to an unverified contact.",
+              "order": 1
+            },
+            {
+              "id": "access-next-record-response",
+              "title": "Keep a simple contact record",
+              "description": "Note when you contacted the office, the channel used, and any reference it provided.",
+              "order": 2
+            }
+          ],
+          "quizQuestions": [
+            {
+              "id": "access-services-check",
+              "moduleId": "rights-accessing-services",
+              "prompt": "What should you do when standard service instructions are not accessible to you?",
+              "options": [
+                "Assume no alternative help exists.",
+                "Ask the responsible service which support or format it offers.",
+                "Send personal records to an unverified account asking for help."
+              ],
+              "correctOptionIndex": 1,
+              "explanation": "The responsible service can explain its current support options. Use official contact routes when discussing a service or personal information."
+            }
+          ]
+        },
+        {
+          "id": "rights-participating-civically",
+          "pathId": "civic-rights-duties",
+          "title": "Participate in civic life",
+          "summary": "Understand common ways to take part in public discussion while checking local rules and responsibilities.",
+          "estimatedMinutes": 7,
+          "learningObjectives": [
+            "Recognize common channels for community input.",
+            "Prepare a constructive contribution based on the published process.",
+            "Distinguish general civic guidance from rights and duties defined by local law."
+          ],
+          "sections": [
+            "Public participation can include community meetings, consultations, elected representatives, or other channels established by an authority. The available channels and eligibility to use them vary by place and subject.",
+            "Before participating, read the published purpose, format, deadline if any, and rules for submitting comments. Keep contributions relevant, accurate, and respectful of other participants.",
+            "Civic duties and legal responsibilities are jurisdiction-specific. For an official obligation, check the relevant law or government source rather than relying on a general learning summary."
+          ],
+          "requirements": [
+            {
+              "id": "participation-process",
+              "title": "Check the participation process",
+              "guidance": "Review the authority's current notice for who may take part, how input is submitted, and what the process covers.",
+              "whyItMatters": "A public meeting or consultation may have a defined purpose and submission method.",
+              "kind": "verification"
+            },
+            {
+              "id": "participation-factual-input",
+              "title": "Prepare a clear contribution",
+              "guidance": "Separate first-hand observations, questions, and suggestions so the reader can understand each point.",
+              "whyItMatters": "Clear input is easier to review and reduces confusion about what change or answer is being requested.",
+              "kind": "communication"
+            }
+          ],
+          "examples": [
+            {
+              "id": "participation-consultation-example",
+              "title": "Commenting on a local proposal",
+              "scenario": "A resident wants to respond to a published proposal that may affect a neighborhood service.",
+              "considerations": [
+                "Read the proposal and confirm the authority's stated way to submit input.",
+                "Describe the practical effect and distinguish facts from personal views.",
+                "Keep a copy of the submitted comment or acknowledgement where available."
+              ],
+              "takeaway": "Use the published channel and make the contribution specific to the proposal."
+            }
+          ],
+          "nextSteps": [
+            {
+              "id": "participation-next-find-notice",
+              "title": "Find the current public notice",
+              "description": "Check the authority's official site or notice board for purpose, participation method, and current dates.",
+              "order": 1
+            },
+            {
+              "id": "participation-next-draft-input",
+              "title": "Draft one focused point",
+              "description": "Write the issue, its local impact, and the question or suggestion you want the authority to consider.",
+              "order": 2
+            }
+          ],
+          "quizQuestions": [
+            {
+              "id": "participation-check",
+              "moduleId": "rights-participating-civically",
+              "prompt": "Before submitting input to a public consultation, what is most useful to check?",
+              "options": [
+                "The authority's stated purpose and submission process.",
+                "An unrelated office's process from another area.",
+                "Whether a general guide guarantees the proposal will change."
+              ],
+              "correctOptionIndex": 0,
+              "explanation": "The authority's notice explains the consultation scope and how it accepts input. Participation does not guarantee a particular outcome."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "public-welfare-benefits",
+      "title": "Public Welfare & Benefits",
+      "category": "Public support",
+      "summary": "Learn a careful way to find public support, review eligibility information, and follow an application without assuming an outcome.",
+      "modules": [
+        {
+          "id": "benefits-find-and-check",
+          "pathId": "public-welfare-benefits",
+          "title": "Find a service and check fit",
+          "summary": "Locate an official program source and compare its published eligibility information with your situation.",
+          "estimatedMinutes": 9,
+          "learningObjectives": [
+            "Locate a program through an official source.",
+            "Separate published eligibility criteria from a personal eligibility decision.",
+            "Ask the program office where to get help with unclear criteria."
+          ],
+          "sections": [
+            "Public support may be offered through different levels of government or authorized organizations. Program names, eligibility, benefits, and application routes are not universal and may change.",
+            "Read the current official program description and identify the criteria it asks applicants to review. If a term is unclear, ask the program office to explain it and how it applies to your circumstances.",
+            "A general guide or an informal conversation cannot determine eligibility. Use the official application or assessment process, and avoid sharing personal or financial details with unverified sites."
+          ],
+          "requirements": [
+            {
+              "id": "benefits-official-source",
+              "title": "Verify the program source",
+              "guidance": "Confirm that the program details come from the responsible authority or an organization it identifies.",
+              "whyItMatters": "Unofficial summaries may be incomplete, outdated, or unrelated to the local program.",
+              "kind": "verification"
+            },
+            {
+              "id": "benefits-criteria-questions",
+              "title": "List unclear criteria as questions",
+              "guidance": "Write down the exact eligibility term or condition you do not understand and ask the program office for clarification.",
+              "whyItMatters": "Eligibility depends on the program's current rules and the information reviewed by its decision-maker.",
+              "kind": "planning"
+            }
+          ],
+          "examples": [
+            {
+              "id": "benefits-fit-example",
+              "title": "Checking a support program",
+              "scenario": "A household finds a public support program but is unsure whether a published criterion applies to them.",
+              "considerations": [
+                "Read the current criteria from the official program source.",
+                "Ask the program office how the unclear term is assessed.",
+                "Use the official assessment or application to receive an individual decision."
+              ],
+              "takeaway": "A guide can help prepare questions, but only the responsible program can assess an application under its rules."
+            }
+          ],
+          "nextSteps": [
+            {
+              "id": "benefits-next-find-program",
+              "title": "Find the responsible program page",
+              "description": "Start from a government directory or a link published by the relevant authority.",
+              "order": 1
+            },
+            {
+              "id": "benefits-next-ask-questions",
+              "title": "Ask about unclear criteria",
+              "description": "Contact the program using its official help route and keep a note of the answer or referral.",
+              "order": 2
+            }
+          ],
+          "quizQuestions": [
+            {
+              "id": "benefits-find-check",
+              "moduleId": "benefits-find-and-check",
+              "prompt": "Who can make an individual eligibility decision for a public benefit?",
+              "options": [
+                "A general learning guide.",
+                "The responsible program through its official assessment process.",
+                "Any website that summarizes the program."
+              ],
+              "correctOptionIndex": 1,
+              "explanation": "Eligibility is assessed by the responsible program under its current rules. General information can help someone prepare but cannot promise a result."
+            }
+          ]
+        },
+        {
+          "id": "benefits-apply-and-follow",
+          "pathId": "public-welfare-benefits",
+          "title": "Apply and follow up safely",
+          "summary": "Use the program's current application route, keep a submission reference, and check how to ask about status or review.",
+          "estimatedMinutes": 8,
+          "learningObjectives": [
+            "Follow the current official application instructions.",
+            "Keep a safe record of a submission and follow-up.",
+            "Find the program's status, correction, and review routes."
+          ],
+          "sections": [
+            "Before applying, check that you have the current form or portal and understand what information it requests. If something does not apply or cannot be provided, ask the program how to handle it rather than guessing.",
+            "Submit personal information only through a channel confirmed by the program. Keep the receipt, acknowledgement, or reference number and note any next step stated by the authority.",
+            "If you need an update or disagree with a decision, follow the program's published status or review process. Keep the decision notice and observe the instructions it provides; no general timeline or appeal route applies everywhere."
+          ],
+          "requirements": [
+            {
+              "id": "benefits-current-route",
+              "title": "Use the current application route",
+              "guidance": "Check the official program page for its current form, portal, office, and submission instructions.",
+              "whyItMatters": "A route or form can change, and a submission to an unrelated channel may not reach the program.",
+              "kind": "process"
+            },
+            {
+              "id": "benefits-reference-record",
+              "title": "Keep the acknowledgement",
+              "guidance": "Save the submission reference and date securely, without sharing them in public messages.",
+              "whyItMatters": "The program may use a reference to locate a submission when answering a status question.",
+              "kind": "recordkeeping"
+            }
+          ],
+          "examples": [
+            {
+              "id": "benefits-status-example",
+              "title": "Following up on an application",
+              "scenario": "An applicant has submitted a form and wants to know whether the program received it.",
+              "considerations": [
+                "Use the status channel published by the program.",
+                "Provide a reference only through the official channel if requested.",
+                "Ask what action is available if the record cannot be located."
+              ],
+              "takeaway": "A secure reference and official status route make follow-up clearer without exposing unnecessary data."
+            }
+          ],
+          "nextSteps": [
+            {
+              "id": "benefits-next-save-receipt",
+              "title": "Save the acknowledgement privately",
+              "description": "Keep the date and reference in a secure place that you can access when contacting the program.",
+              "order": 1
+            },
+            {
+              "id": "benefits-next-find-review-route",
+              "title": "Note the status and review route",
+              "description": "Read the program's current instructions for updates, corrections, and review of a decision.",
+              "order": 2
+            }
+          ],
+          "quizQuestions": [
+            {
+              "id": "benefits-follow-check",
+              "moduleId": "benefits-apply-and-follow",
+              "prompt": "How should you follow up about a benefit application?",
+              "options": [
+                "Post the application reference publicly so someone can find it.",
+                "Use the program's official status route and keep the reference private.",
+                "Assume the same response time applies to every program."
+              ],
+              "correctOptionIndex": 1,
+              "explanation": "Use the official status process and protect the reference. Program timelines differ, so check the current instructions for the specific program."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "local-governance-grievances",
+      "title": "Local Governance & Grievances",
+      "category": "Local services and review",
+      "summary": "Identify the authority responsible for a local service, make a clear request, and follow the official grievance process.",
+      "modules": [
+        {
+          "id": "local-find-responsible-authority",
+          "pathId": "local-governance-grievances",
+          "title": "Find the responsible local authority",
+          "summary": "Describe a local service issue and check which public body is responsible before submitting a request.",
+          "estimatedMinutes": 8,
+          "learningObjectives": [
+            "Describe the issue with a location and service category.",
+            "Check the official directory for the responsible public body.",
+            "Separate an information request from a service complaint or emergency report."
+          ],
+          "sections": [
+            "Local services may be handled by different public bodies depending on the service and place. A municipal or local office may not be responsible for every issue in its area.",
+            "Gather a concise description, the affected location, when the issue occurred, and any previous service reference. Avoid including sensitive personal information unless the official channel asks for it.",
+            "Use the authority's official directory or service page to identify the correct office and channel. If there is immediate danger, use the locally designated emergency service rather than a routine grievance route."
+          ],
+          "requirements": [
+            {
+              "id": "local-location-service",
+              "title": "Identify the location and service",
+              "guidance": "Record the relevant area and describe the service or public facility involved.",
+              "whyItMatters": "Responsibility may depend on the location and type of service.",
+              "kind": "information"
+            },
+            {
+              "id": "local-contact-verified",
+              "title": "Verify the office and channel",
+              "guidance": "Use a current official directory, notice, or service page to confirm where to send the request.",
+              "whyItMatters": "A verified route reduces misdirected requests and protects contact details or attachments.",
+              "kind": "verification"
+            }
+          ],
+          "examples": [
+            {
+              "id": "local-office-example",
+              "title": "Reporting a public-space issue",
+              "scenario": "A resident notices a recurring maintenance issue in a public space and is unsure which office manages it.",
+              "considerations": [
+                "Describe the place and issue without speculation about responsibility.",
+                "Check the local authority's official service directory.",
+                "Use the listed reporting channel and keep any reference provided."
+              ],
+              "takeaway": "A precise location and verified service route help the responsible office assess a report."
+            }
+          ],
+          "nextSteps": [
+            {
+              "id": "local-next-check-directory",
+              "title": "Check the local service directory",
+              "description": "Search the official directory by service and location, then confirm the contact route is current.",
+              "order": 1
+            },
+            {
+              "id": "local-next-write-summary",
+              "title": "Write a short factual summary",
+              "description": "Include what happened, where, when, and what response or information you are seeking.",
+              "order": 2
+            }
+          ],
+          "quizQuestions": [
+            {
+              "id": "local-authority-check",
+              "moduleId": "local-find-responsible-authority",
+              "prompt": "What is a useful step before sending a local service request?",
+              "options": [
+                "Verify the responsible office and channel from an official source.",
+                "Assume the nearest office handles every local service.",
+                "Send the same personal records to several offices just in case."
+              ],
+              "correctOptionIndex": 0,
+              "explanation": "Responsibility depends on service and location. Verifying the official route avoids unnecessary disclosure and misdirected requests."
+            }
+          ]
+        },
+        {
+          "id": "local-submit-follow-grievance",
+          "pathId": "local-governance-grievances",
+          "title": "Submit and follow a grievance",
+          "summary": "Present the facts, state the response you are seeking, retain the acknowledgement, and use the published escalation route if needed.",
+          "estimatedMinutes": 9,
+          "learningObjectives": [
+            "Write a factual and focused grievance.",
+            "Keep a submission reference and track official responses.",
+            "Find the stated review or escalation route without assuming a universal timeline."
+          ],
+          "sections": [
+            "A useful grievance explains the service issue, relevant location and dates, steps already taken, and the response or remedy being requested. Keep the account factual and distinguish what you observed from what you suspect.",
+            "Submit through the official grievance channel and keep its acknowledgement or reference. If supporting material is requested, send only relevant information through the channel the authority identifies.",
+            "Read the authority's current instructions for updates and escalation. If a response is delayed or does not address the issue, follow the stated process and retain copies of the correspondence. Local timelines and review bodies vary."
+          ],
+          "requirements": [
+            {
+              "id": "grievance-facts-request",
+              "title": "State the facts and requested response",
+              "guidance": "Use a short timeline, describe the service impact, and say what information or action you are asking the office to consider.",
+              "whyItMatters": "A focused account helps the receiving office understand and route the concern.",
+              "kind": "communication"
+            },
+            {
+              "id": "grievance-acknowledgement",
+              "title": "Keep the grievance reference",
+              "guidance": "Save the official acknowledgement and use the published status or escalation channel for follow-up.",
+              "whyItMatters": "The reference can help connect follow-up to the original submission.",
+              "kind": "recordkeeping"
+            }
+          ],
+          "examples": [
+            {
+              "id": "grievance-followup-example",
+              "title": "Following up on an unresolved issue",
+              "scenario": "A resident submitted a service concern and has not received a response that addresses the issue.",
+              "considerations": [
+                "Check the acknowledgement for a status or review route.",
+                "Follow the authority's current escalation instructions and include the reference if requested.",
+                "Keep the follow-up factual and retain a copy."
+              ],
+              "takeaway": "Use the published process and document each contact; do not assume a universal response deadline."
+            }
+          ],
+          "nextSteps": [
+            {
+              "id": "grievance-next-review-channel",
+              "title": "Review the grievance instructions",
+              "description": "Check how the authority accepts, acknowledges, and reviews concerns, including any stated escalation route.",
+              "order": 1
+            },
+            {
+              "id": "grievance-next-follow-up",
+              "title": "Follow up with the reference",
+              "description": "Use the official status channel, provide the reference if requested, and record the response.",
+              "order": 2
+            }
+          ],
+          "quizQuestions": [
+            {
+              "id": "grievance-follow-check",
+              "moduleId": "local-submit-follow-grievance",
+              "prompt": "What should you do after submitting a grievance through an official channel?",
+              "options": [
+                "Keep its acknowledgement and check the authority's stated follow-up process.",
+                "Assume the submission guarantees a specific remedy.",
+                "Publish the full grievance and personal details to get a faster response."
+              ],
+              "correctOptionIndex": 0,
+              "explanation": "Keep the reference private and use the authority's official status or escalation route. Submission does not guarantee a particular result."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "referenceCards": [
+    {
+      "id": "reference-official-source",
+      "title": "Start with an official source",
+      "category": "Finding a service",
+      "summary": "Confirm the responsible office and current instructions before sharing information or applying.",
+      "details": [
+        "Use a government directory, official service page, or contact channel published by the responsible authority.",
+        "Check that the service, location, and request type match your situation.",
+        "Confirm current forms, accepted evidence, charges, support options, and follow-up routes directly with the authority."
+      ],
+      "searchTerms": ["official", "authority", "service", "verify", "contact"],
+      "relatedModuleIds": ["records-understanding-a-record", "benefits-find-and-check", "local-find-responsible-authority"],
+      "authorityNote": "This guide does not identify a universal office; responsibility depends on the service and jurisdiction."
+    },
+    {
+      "id": "reference-prepare-request",
+      "title": "Prepare a clear request",
+      "category": "Planning",
+      "summary": "A concise request helps an office understand the service outcome or information you need.",
+      "details": [
+        "State the outcome you are seeking and the service involved.",
+        "Include relevant dates, location, and reference numbers when appropriate.",
+        "Ask one clear question at a time and request accessible communication support if needed."
+      ],
+      "searchTerms": ["request", "prepare", "question", "accessible", "communication"],
+      "relatedModuleIds": ["records-understanding-a-record", "rights-accessing-services", "local-submit-follow-grievance"],
+      "authorityNote": "Use the current form and information requirements stated by the responsible service."
+    },
+    {
+      "id": "reference-protect-personal-information",
+      "title": "Protect personal information",
+      "category": "Privacy and safety",
+      "summary": "Share only what is needed, through a channel verified with the responsible service.",
+      "details": [
+        "Do not post identity, financial, benefit, or case reference information in public spaces.",
+        "Check the web address or contact details against an official source before sending records.",
+        "Keep acknowledgements and copies in a private place and share them only when requested through an official channel."
+      ],
+      "searchTerms": ["privacy", "personal data", "records", "secure", "reference"],
+      "relatedModuleIds": ["records-request-or-correction", "benefits-apply-and-follow", "local-submit-follow-grievance"],
+      "authorityNote": "Follow the privacy and secure-submission instructions published by the responsible authority."
+    },
+    {
+      "id": "reference-keep-a-record",
+      "title": "Keep a simple service record",
+      "category": "Follow-up",
+      "summary": "Record the date, official channel, reference, and next step for each important contact.",
+      "details": [
+        "Keep a copy of the submitted request or a brief note of what you asked.",
+        "Save any acknowledgement, reference number, or response securely.",
+        "Use the authority's published status and review routes when following up."
+      ],
+      "searchTerms": ["receipt", "acknowledgement", "reference number", "status", "follow-up"],
+      "relatedModuleIds": ["records-request-or-correction", "benefits-apply-and-follow", "local-submit-follow-grievance"],
+      "authorityNote": "Response times and escalation processes differ; use the instructions for the specific service."
+    }
+  ]
+}
